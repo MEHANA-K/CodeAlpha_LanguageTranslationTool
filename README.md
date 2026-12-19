@@ -1,4 +1,5 @@
 
+
 # Language Translation Tool
 
 A web-based Language Translation Tool developed using Python Flask, HTML, CSS, Bootstrap, and JavaScript. It uses the MyMemory Translation API to translate text between multiple languages.
@@ -9,34 +10,37 @@ A web-based Language Translation Tool developed using Python Flask, HTML, CSS, B
 - Supports English, Malayalam, Hindi, Arabic, French, German, and Spanish.
 - Swap source and target languages.
 - Clear source and translated text.
-- Copy translated text.
-- UTF-8 byte counter with a 500-byte limit.
+- Copy translated text to the clipboard.
+- UTF-8 byte counter with a 500-byte input limit.
 - Input validation and error handling.
 - Responsive user interface.
-- Translation loading and status messages.
+- Translation loading indicator and status messages.
 
 ## Technologies Used
 
-- Python
-- Flask
-- HTML5
-- CSS3
-- Bootstrap 5
-- JavaScript
-- Fetch API
-- MyMemory Translation API
+- **Backend:** Python, Flask
+- **Frontend:** HTML5, CSS3, Bootstrap 5, JavaScript
+- **API Integration:** MyMemory Translation API
+- **HTTP Requests:** Python Requests library
+- **Browser Communication:** JavaScript Fetch API
 
 ## Project Structure
 
 ```text
 CodeAlpha_LanguageTranslationTool/
+│
 ├── app.py
 ├── requirements.txt
+├── README.md
+├── .gitignore
+│
 ├── templates/
 │   └── index.html
+│
 └── static/
     ├── css/
     │   └── style.css
+    │
     └── js/
         └── script.js
 ```
@@ -55,52 +59,82 @@ git clone https://github.com/MEHANA-K/CodeAlpha_LanguageTranslationTool.git
 cd CodeAlpha_LanguageTranslationTool
 ```
 
-### 3. Install dependencies
+### 3. Create a virtual environment (optional)
+
+```bash
+python -m venv venv
+```
+
+Activate it on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 4. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the application
+### 5. Run the application
 
 ```bash
 python app.py
 ```
 
-### 5. Open in your browser
+### 6. Open the application
 
-```text
+Open your browser and visit:
+
 http://127.0.0.1:5000
-```
 
-## API
+## API Information
 
-This project uses the MyMemory Translation API.
+This project uses the **MyMemory Translation API** to process translation requests.
 
-API endpoint: https://api.mymemory.translated.net/get
+**API Endpoint:**
 
-## Project Information
+https://api.mymemory.translated.net/get
 
-Developed as part of the CodeAlpha Internship Project.
+The application sends the source text and selected language pair to the API and displays the translated response.
+
+No Google Cloud or Microsoft Azure billing account is required for this implementation.
 
 ## Application Screenshots
 
-### Home Page
-![Home Page](home.png)
+### 1. Home Page
 
-### Arabic to English
-![Arabic to English](Arabic-English.png)
+![Home Page](https://github.com/MEHANA-K/CodeAlpha_LanguageTranslationTool/raw/main/home.png)
 
-### Hindi to Arabic
-![Hindi to Arabic](Hindi-Arabic.png)
+### 2. Arabic to English
 
-### Malayalam to Hindi
-![Malayalam to Hindi](Malayalam-Hindi.png)
+![Arabic to English](https://github.com/MEHANA-K/CodeAlpha_LanguageTranslationTool/raw/main/Arabic-English.png)
 
-### Malayalam to English
-![Malayalam to English](Malayalm-English.png)
+### 3. Hindi to Arabic
+
+![Hindi to Arabic](https://github.com/MEHANA-K/CodeAlpha_LanguageTranslationTool/raw/main/Hindi-Arabic.png)
+
+### 4. Malayalam to Hindi
+
+![Malayalam to Hindi](https://github.com/MEHANA-K/CodeAlpha_LanguageTranslationTool/raw/main/Malayalam-Hindi.png)
+
+### 5. Malayalam to English
+
+![Malayalam to English](https://github.com/MEHANA-K/CodeAlpha_LanguageTranslationTool/raw/main/Malayalm-English.png)
+
+## Project Information
+
+Developed as part of the **CodeAlpha Internship Project**.
 
 ## Author
 
-MEHANA-K
+**MEHANA-K**
+
+GitHub: https://github.com/MEHANA-K
+
+## License
+
+This project is developed for educational and internship purposes.
+
 
