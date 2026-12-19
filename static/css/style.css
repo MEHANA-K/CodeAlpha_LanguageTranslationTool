@@ -1,0 +1,29 @@
+
+body {
+    background: #f4f7fc;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    padding: 15px 0;
+}
+
+.card {
+    border: none;
+    border-radius: 14px;
+}
+
+textarea {
+    resize: none;
+    font-size: 15px;
+}
+
+textarea:focus,
+.form-select:focus {
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+.btn-primary {
+    border-radius: 8px;
+}
