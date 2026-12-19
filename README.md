@@ -83,6 +83,23 @@ API endpoint: https://api.mymemory.translated.net/get
 
 Developed as part of the CodeAlpha Internship Project.
 
+## Application Screenshots
+
+### Home Page
+![Home Page](home.png)
+
+### Arabic to English
+![Arabic to English](Arabic-English.png)
+
+### Hindi to Arabic
+![Hindi to Arabic](Hindi-Arabic.png)
+
+### Malayalam to Hindi
+![Malayalam to Hindi](Malayalam-Hindi.png)
+
+### Malayalam to English
+![Malayalam to English](Malayalm-English.png)
+
 ## Author
 
 MEHANA-K
