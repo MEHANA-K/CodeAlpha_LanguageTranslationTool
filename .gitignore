@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Flask and local development
+.flaskenv
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code settings 
+.vscode/
